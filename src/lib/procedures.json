@@ -1,0 +1,449 @@
+
+[
+  {
+    "id": "centar_buying_apartment",
+    "municipality": "Centar",
+    "title": "Buying apartment",
+    "documents": [
+      {
+        "name": "Purchase agreement signed at a notary (Kupoprodajni ugovor) + IDs of parties",
+        "details": "Legal transfer of ownership",
+        "location": "Javni bilježnik / Notar",
+        "address": "Any licensed notary in Sarajevo Canton",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://elba.ba/ugovor-o-kupoprodaji-nekretnine-sve-sto-trebate-znati/",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Land registry extract (ZK izvadak) & check of encumbrances",
+        "details": "Verify ownership/encumbrances before purchase",
+        "location": "Zemljišnoknjižni ured – Općinski sud u Sarajevu",
+        "address": "Šenoina 1, Sarajevo (example court address)",
+        "hours": null,
+        "fee": "5 KM (example fee; verify)",
+        "processing_time": null,
+        "source_url": "https://opsud-sarajevo.pravosudje.ba/vstvfo/B/46/kategorije-vijesti/1454/1459/1474",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Tax declaration of property transfer (prijava prometa nekretnina)",
+        "details": "Property transfer tax (rate set by KS law; exemptions may apply)",
+        "location": "Porezna uprava FBiH – Kantonalna ispostava Sarajevo",
+        "address": "Velešići bb, Sarajevo (check local office)",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://www.paragraf.ba/propisi/kantona-sarajevo/zakon-o-porezu-na-promet-nekretnina-i-porezu-na-naslijedje-i-poklone.html",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Utility debt clearances (grijanje, voda, struja, upravitelj)",
+        "details": "Confirm no outstanding communal debts",
+        "location": "Javna komunalna preduzeća / Upravitelj zgrade",
+        "address": "According to the building/service provider",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://prostor.ba/clanak/73/ugovor-o-kupoprodaji-nekretnine",
+        "last_checked": "2025-10-13"
+      }
+    ]
+  },
+  {
+    "id": "centar_drivers_license",
+    "municipality": "Centar",
+    "title": "Drivers license",
+    "documents": [
+      {
+        "name": "Proof of fee payment (bank/post)",
+        "details": "Administrative fee",
+        "location": "Banka / Pošta",
+        "address": "Any bank or post office",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-vozacke-dozvole",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Medical certificate (as required; initial license not older than 1 year)",
+        "details": "Health fitness for driving",
+        "location": "Ovlaštena zdravstvena ustanova",
+        "address": "Authorized medical institution",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-vozacke-dozvole",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Application submission at MUP KS – prijem zahtjeva za vozačke dozvole",
+        "details": "Submit request and collect license",
+        "location": "Sektor za građanska stanja Centar",
+        "address": "Augusta Brauna 5, Sarajevo",
+        "hours": "07:30–16:00",
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://mup.ks.gov.ba/organizacija/upravaadminoac",
+        "last_checked": "2025-10-13"
+      }
+    ]
+  },
+  {
+    "id": "centar_national_id",
+    "municipality": "Centar",
+    "title": "National id",
+    "documents": [
+      {
+        "name": "Birth certificate (Izvod iz matične knjige rođenih)",
+        "details": "Proof of identity and civil status",
+        "location": "Nadležna općinska matična služba",
+        "address": "Općina Centar – Matični ured (municipal registry office)",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-licne-karte-bih-drzavljanima",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Citizenship certificate (Izvod iz matične knjige državljana, < 6 months old)",
+        "details": "Proof of BiH citizenship",
+        "location": "Nadležna općinska matična služba",
+        "address": "Općina Centar – Matični ured (municipal registry office)",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-licne-karte-bih-drzavljanima",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Proof of payment (bank/post). If paid online, get bank stamp and signature.",
+        "details": "Administrative fee",
+        "location": "Banka / Pošta",
+        "address": "Any bank or post office",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-licne-karte-bih-drzavljanima",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Application submission at MUP KS (Sektor za građanska stanja)",
+        "details": "Submit request and capture biometrics",
+        "location": "MUP KS – Sektor za građanska stanja Centar",
+        "address": "Augusta Brauna 5, Sarajevo",
+        "hours": "07:30–16:00",
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://mup.ks.gov.ba/organizacija/upravaadminoac",
+        "last_checked": "2025-10-13"
+      }
+    ]
+  },
+  {
+    "id": "centar_passport",
+    "municipality": "Centar",
+    "title": "Passport",
+    "documents": [
+      {
+        "name": "Proof of payment (bank/post). If paid online, get bank stamp and signature.",
+        "details": "Administrative fee for passport",
+        "location": "Banka / Pošta",
+        "address": "Any bank or post office",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-putne-isprave",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "ID card (Lična karta)",
+        "details": "Identity check",
+        "location": "MUP KS – Sektor za građanska stanja",
+        "address": "Shown on site",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-putne-isprave",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Birth certificate with JMB (for minors without ID card)",
+        "details": "Required for minors",
+        "location": "Nadležna općinska matična služba",
+        "address": "Općina Centar – Matični ured",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-putne-isprave",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Existing passport (if renewing)",
+        "details": "On-view verification",
+        "location": "MUP KS – Sektor putnih isprava",
+        "address": "Submit at local PU",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-putne-isprave",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Application submission at MUP KS – Sektor putnih isprava",
+        "details": "Submit request and capture biometrics",
+        "location": "Sektor za građanska stanja Centar",
+        "address": "Augusta Brauna 5, Sarajevo",
+        "hours": "07:30–16:00",
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://mup.ks.gov.ba/organizacija/upravaadminoac",
+        "last_checked": "2025-10-13"
+      }
+    ]
+  },
+  {
+    "id": "centar_scholarship",
+    "municipality": "Centar",
+    "title": "Scholarship",
+    "documents": [
+      {
+        "name": "Application as per current municipal competition (prijava + supporting docs per call)",
+        "details": "Scholarship application",
+        "location": "Općina Centar Sarajevo – Služba za obrazovanje",
+        "address": "Mis Irbina 1, Sarajevo (municipal HQ)",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://www.centar.ba/vijesti/20685/objavljen-konkurs-za-stipendiranje-srednjoskolaca",
+        "last_checked": "2025-10-13"
+      }
+    ]
+  },
+  {
+    "id": "novi_grad_buying_apartment",
+    "municipality": "Novi Grad",
+    "title": "Buying apartment",
+    "documents": [
+      {
+        "name": "Purchase agreement signed at a notary (Kupoprodajni ugovor) + IDs of parties",
+        "details": "Legal transfer of ownership",
+        "location": "Javni bilježnik / Notar",
+        "address": "Any licensed notary in Sarajevo Canton",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://elba.ba/ugovor-o-kupoprodaji-nekretnine-sve-sto-trebate-znati/",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Land registry extract (ZK izvadak) & check of encumbrances",
+        "details": "Verify ownership/encumbrances before purchase",
+        "location": "Zemljišnoknjižni ured – Općinski sud u Sarajevu",
+        "address": "Šenoina 1, Sarajevo (example court address)",
+        "hours": null,
+        "fee": "5 KM (example fee; verify)",
+        "processing_time": null,
+        "source_url": "https://opsud-sarajevo.pravosudje.ba/vstvfo/B/46/kategorije-vijesti/1454/1459/1474",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Tax declaration of property transfer (prijava prometa nekretnina)",
+        "details": "Property transfer tax (rate set by KS law; exemptions may apply)",
+        "location": "Porezna uprava FBiH – Kantonalna ispostava Sarajevo",
+        "address": "Velešići bb, Sarajevo (check local office)",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://www.paragraf.ba/propisi/kantona-sarajevo/zakon-o-porezu-na-promet-nekretnina-i-porezu-na-naslijedje-i-poklone.html",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Utility debt clearances (grijanje, voda, struja, upravitelj)",
+        "details": "Confirm no outstanding communal debts",
+        "location": "Javna komunalna preduzeća / Upravitelj zgrade",
+        "address": "According to the building/service provider",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://prostor.ba/clanak/73/ugovor-o-kupoprodaji-nekretnine",
+        "last_checked": "2025-10-13"
+      }
+    ]
+  },
+  {
+    "id": "novi_grad_drivers_license",
+    "municipality": "Novi Grad",
+    "title": "Drivers license",
+    "documents": [
+      {
+        "name": "Proof of fee payment (bank/post)",
+        "details": "Administrative fee",
+        "location": "Banka / Pošta",
+        "address": "Any bank or post office",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-vozacke-dozvole",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Medical certificate (as required; initial license not older than 1 year)",
+        "details": "Health fitness for driving",
+        "location": "Ovlaštena zdravstvena ustanova",
+        "address": "Authorized medical institution",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-vozacke-dozvole",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Application submission at MUP KS – prijem zahtjeva za vozačke dozvole",
+        "details": "Submit request and collect license",
+        "location": "PU Novi Grad – Šalter sala",
+        "address": "Prvomajska 22, Sarajevo",
+        "hours": "07:30–16:00",
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://mup.ks.gov.ba/organizacija/upravaadminoang",
+        "last_checked": "2025-10-13"
+      }
+    ]
+  },
+  {
+    "id": "novi_grad_national_id",
+    "municipality": "Novi Grad",
+    "title": "National id",
+    "documents": [
+      {
+        "name": "Birth certificate (Izvod iz matične knjige rođenih)",
+        "details": "Proof of identity and civil status",
+        "location": "Nadležna općinska matična služba",
+        "address": "Općina Novi Grad – Matični ured (municipal registry office)",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-licne-karte-bih-drzavljanima",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Citizenship certificate (Izvod iz matične knjige državljana, < 6 months old)",
+        "details": "Proof of BiH citizenship",
+        "location": "Nadležna općinska matična služba",
+        "address": "Općina Novi Grad – Matični ured (municipal registry office)",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-licne-karte-bih-drzavljanima",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Proof of payment (bank/post). If paid online, get bank stamp and signature.",
+        "details": "Administrative fee",
+        "location": "Banka / Pošta",
+        "address": "Any bank or post office",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-licne-karte-bih-drzavljanima",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Application submission at MUP KS (Sektor za građanska stanja)",
+        "details": "Submit request and capture biometrics",
+        "location": "MUP KS – Sektor za građanska stanja Novi Grad (PU Novi Grad)",
+        "address": "Prvomajska 22, Sarajevo",
+        "hours": "07:30–16:00",
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://mup.ks.gov.ba/organizacija/upravaadminoang",
+        "last_checked": "2025-10-13"
+      }
+    ]
+  },
+  {
+    "id": "novi_grad_passport",
+    "municipality": "Novi Grad",
+    "title": "Passport",
+    "documents": [
+      {
+        "name": "Proof of payment (bank/post). If paid online, get bank stamp and signature.",
+        "details": "Administrative fee for passport",
+        "location": "Banka / Pošta",
+        "address": "Any bank or post office",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-putne-isprave",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "ID card (Lična karta)",
+        "details": "Identity check",
+        "location": "MUP KS – Sektor za građanska stanja",
+        "address": "Shown on site",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-putne-isprave",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Birth certificate with JMB (for minors without ID card)",
+        "details": "Required for minors",
+        "location": "Nadležna općinska matična služba",
+        "address": "Općina Novi Grad – Matični ured",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-putne-isprave",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Existing passport (if renewing)",
+        "details": "On-view verification",
+        "location": "MUP KS – Sektor putnih isprava",
+        "address": "Submit at local PU",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://ap.ks.gov.ba/administrativni-postupak/izdavanje-putne-isprave",
+        "last_checked": "2025-10-13"
+      },
+      {
+        "name": "Application submission at MUP KS – Sektor putnih isprava",
+        "details": "Submit request and capture biometrics",
+        "location": "PU Novi Grad – Šalter sala",
+        "address": "Prvomajska 22, Sarajevo",
+        "hours": "07:30–16:00",
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://www.tvsa.ba/svecano-otvorena-nova-salter-sala-sektora-za-gradjanska-stanja-novi-grad-zahtjevi-za-licne-karte-pasose-vozacke-dozvole-od-sada-na-novoj-lokaciji/",
+        "last_checked": "2025-10-13"
+      }
+    ]
+  },
+  {
+    "id": "novi_grad_scholarship",
+    "municipality": "Novi Grad",
+    "title": "Scholarship",
+    "documents": [
+      {
+        "name": "Application as per current municipal competition (prijava + supporting docs per call)",
+        "details": "Scholarship application",
+        "location": "Općina Novi Grad Sarajevo – Odjel za obrazovanje",
+        "address": "Bulevar Meše Selimovića 97, Sarajevo (general municipal address)",
+        "hours": null,
+        "fee": null,
+        "processing_time": null,
+        "source_url": "https://www.novigradsarajevo.ba/news/invitation/k-o-n-k-u-r-s-za-stipendiranje-ucenika-i-studenata-sa-podrucja-opcine-novi-grad-sarajevo-za-skolsku-2025-26-godinu/",
+        "last_checked": "2025-10-13"
+      }
+    ]
+  }
+]
+
+    
